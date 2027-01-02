@@ -137,6 +137,12 @@ Prototypes, dailies and things I'm still poking at. Some have public source, som
 - **[Qno](https://qno.futile.studio)** · Uno, except the cards are quantum gates. Superposition is a hand you actually hold. [Source](https://github.com/MayurJivani/Qno-web)
 - **[Dealies](https://dealies.futile.studio)** · An underground card club. Hold'em and blackjack with friends, for virtual chips.
 - **[Clocktower Table](https://towerbell.futile.studio)** · A community-made Blood on the Clocktower table: the Storyteller's Grimoire, with games run on phones.
+- **[Abyss](https://abyss.futile.studio)** · No one sails innocent. A hidden-faction pirate voyage for 5 to 11 players on one TV. [Source](https://github.com/MayurJivani/Abyss)
+- **[Hotline](https://hotline.futile.studio)** · A con-artist game show for 4 to 24 people on one sofa. Deals, promises, secret roles, 44 challenges. [Source](https://github.com/MayurJivani/Hotline)
+- **[Tint](https://tint.futile.studio)** · It's all relative. One word, a board of 480 colours, and everyone's marker on the one they think you meant. [Source](https://github.com/MayurJivani/tint)
+- **[Missive](https://missive.futile.studio)** · Love Letter for 2 to 6 players, illustrated and played on your phones. [Source](https://github.com/MayurJivani/missive)
+- **[Yappy](https://yappy.futile.studio)** · A loud team guessing game. Describe it, then one word, then act it out, with the same cards every round.
+- **[Stonks](https://stonks.futile.studio)** · A stock exchange card game for 2 to 6 players. Trade on your phone, then watch the prices settle.
 
 **Games for 400 people at once**
 - **[Dabber](https://dabber.futile.studio)** · One live match, a different daily game every round, the board goes dark seat by seat.
@@ -151,6 +157,10 @@ Prototypes, dailies and things I'm still poking at. Some have public source, som
 - **[Atlas](https://atlas.futile.studio)** · A library for NASA's public image archive, opening on the Artemis II flight release.
 - **[Two Rooms & a Boom](https://muddle.futile.studio)** · The party game for 6 to 30 people. One TV, everyone's phone.
 - **[WANT / NOT YET](https://gigs.futile.studio)** · Pin what you want, send friends one link, they quietly call dibs.
+- **[Futile Club](https://club.futile.studio)** · The arcade for all of the above. One account across the games, and one room code for a whole game night.
+- **[Nook](https://nook.futile.studio)** · The learning room calendar for a student residence in Paderborn. Request a day, a tutor approves, nobody double books.
+- **[BuckIt](https://buckit.futile.studio)** · Split expenses with friends, scan a receipt and split it by item. Passkey sign-in only.
+- **[Sidequest](https://sidequest.futile.studio)** · Errands as side missions. Write a task, get a briefing, earn XP, send missions to friends.
 
 ---
 
@@ -176,7 +186,8 @@ At 1am the problem is on this side of the wall, which I like.
 
 - **Sound as a network.** Knock joins rooms with ultrasound, and Sextant works out where phones are by listening to each other.
 - **One game, hundreds of people.** Dabber, Pressure and Consensus put up to 400 players in the same live match.
-- **The TV and phones format.** Noggin, Croon and Two Rooms & a Boom all use the TV as the board and every phone as a controller.
+- **The TV and phones format.** Noggin, Croon, Abyss, Hotline and Tint all use the TV as the board and every phone as a controller.
+- **One account for every game.** Futile Club signs you in once, and the games know who you are.
 - **A turntable you can actually spin**, for the record shelf on futile.studio.
 
 ## Activity
